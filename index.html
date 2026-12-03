@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Roberto Bermudez · PRISM</title>
-<meta name="description" content="How I used AI to turn eight unreadable back-office reports into PRISM, a reporting and intelligence platform with its own AI assistant.">
+<meta name="description" content="How I used AI to bring eight separate back-office reports together in PRISM, a reporting and intelligence platform with its own AI assistant.">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://bermudezrob47-cpu.github.io/">
-<meta property="og:title" content="PRISM: from eight unreadable reports to one place for every answer">
+<meta property="og:title" content="PRISM: from eight separate reports to one place for every answer">
 <meta property="og:description" content="How I used AI to build PRISM, my firm's reporting and intelligence platform, and Ask PRISM, its AI assistant.">
-<meta property="og:image" content="https://bermudezrob47-cpu.github.io/ask-prism-v2.png">
-<meta property="og:image:width" content="1365">
-<meta property="og:image:height" content="624">
+<meta property="og:image" content="https://bermudezrob47-cpu.github.io/ask-prism.png">
+<meta property="og:image:width" content="1576">
+<meta property="og:image:height" content="908">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -167,6 +167,14 @@ ul.feat li{padding-left:28px;position:relative;color:var(--body)}
 ul.feat li:before{content:"";position:absolute;left:4px;top:9px;width:9px;height:9px;border-radius:2px;transform:rotate(45deg);background:linear-gradient(135deg,var(--blue),var(--teal))}
 .cap{font-size:13px;color:var(--dim);margin-top:12px}
 
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 20px 18px}
+.skill h3{margin:0 0 6px;font:600 16px/1.3 Inter,system-ui,sans-serif;color:var(--ink)}
+.skill h3:before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;transform:rotate(45deg);margin:0 10px 2px 2px;background:linear-gradient(135deg,var(--blue),var(--teal))}
+.skill p{margin:0;font-size:14.5px;line-height:1.5;color:var(--muted)}
+.step ul.feat{margin-top:4px;gap:10px}
+.step ul.feat li{font-size:15.5px;line-height:1.55}
+.step ul.feat b{color:var(--ink);font-weight:600}
 .next{background:linear-gradient(135deg,color-mix(in srgb,var(--blue) 16%,transparent),color-mix(in srgb,var(--teal) 10%,transparent));border:1px solid var(--line);border-radius:18px;padding:30px}
 .note{font-size:14px;color:var(--dim);font-style:italic}
 footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;color:var(--dim);font-size:14px}
@@ -188,6 +196,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
   .step{min-height:78vh;justify-content:flex-start;padding:28px 0 0}
   .two{grid-template-columns:1fr;gap:10px}
   .stats{grid-template-columns:1fr 1fr}
+  .skills{grid-template-columns:1fr 1fr}
   .hero{padding:72px 0 28px}
   .hero-3d{margin-top:40px}
   .rep{font-size:9px;padding:6px 7px}
@@ -198,6 +207,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
   .wrap{padding:0 16px}
   .stage-col{margin:0 -16px;padding:24px 16px 10px}
   .stat b{font-size:36px}
+  .skills{grid-template-columns:1fr}
   .lead{font-size:16.5px}
   .d-tabs span:nth-child(n+5){display:none}
   .progress{font-size:11px}
@@ -231,15 +241,15 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
       <circle cx="50" cy="58" r="4" fill="#fff"/>
     </svg>
     <div class="eyebrow">Roberto (Bobby) Bermudez · MDB Capital</div>
-    <h1>From eight unreadable reports<br>to <em class="grad">one place for every answer</em></h1>
-    <p class="lead">I'm not a software developer. I used AI as my engineering partner to build PRISM, my firm's reporting and intelligence platform, and gave it an AI assistant the whole team can talk to.</p>
+    <h1>From eight separate reports<br>to <em class="grad">one place for every answer</em></h1>
+    <p class="lead">I'm not a software developer by training. I learned to build with AI, then designed, built and launched PRISM, my firm's reporting and intelligence platform, complete with an AI assistant the whole team can talk to.</p>
     <div class="cta">
       <a class="btn primary" href="https://www.linkedin.com/in/roberto-bermudez-6012aa218/" target="_blank" rel="noopener">Connect on LinkedIn</a>
       <a class="btn" href="#story">See how it works</a>
     </div>
     <div class="hero-3d">
       <div class="hero-shot" id="heroShot">
-        <img src="ask-prism-v2.png" alt="The Ask PRISM home screen: a greeting, a question box with voice and file buttons, blurred insight cards and a live ticker of MDB offerings" width="1365" height="624" fetchpriority="high">
+        <img src="ask-prism.png" alt="The Ask PRISM home screen: a greeting, a question box with voice and file buttons, suggested questions and a live ticker of MDB offerings" width="1576" height="908" fetchpriority="high">
       </div>
     </div>
     <p class="hero-cap">Ask PRISM, the AI assistant inside the platform. The platform itself is password-protected because it holds real client data.</p>
@@ -251,10 +261,10 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
     <div class="steps">
       <article class="step active" data-step="0">
         <div class="copy">
-          <div class="num"><b>01</b> &nbsp;THE PROBLEM</div>
-          <h2>The data existed. Only one team could read it.</h2>
-          <p>Every client and deal number at MDB Capital came from the back office as eight separate reports, each with its own layout, its own dates and its own way of naming accounts. Only our Trading Operations team worked with them.</p>
-          <p>So any time management needed something, even a simple question like <em>"what does this client hold?"</em> or <em>"how are our deal investors doing?"</em>, they had to ask Trading Operations, and someone there had to look it up by hand, either in the reports or one brokerage account at a time. Every single time. It slowed everyone down and pulled that team away from their real work.</p>
+          <div class="num"><b>01</b> &nbsp;THE OPPORTUNITY</div>
+          <h2>All the data was there. It just lived in eight places.</h2>
+          <p>Client and deal information at MDB Capital arrives as eight separate reports, each with its own layout, dates and account format. Everything we needed was in them, but turning them into a quick answer meant pulling several files together.</p>
+          <p>I saw a chance to put the questions management asks every day, like <em>"what does this client hold?"</em> or <em>"how are our deal investors doing?"</em>, one click away for anyone on the team.</p>
           <div class="chips" aria-label="The eight reports">
             <span class="chip">Accounts</span><span class="chip">Positions</span><span class="chip">Cash balances</span><span class="chip">Money market funds</span><span class="chip">Trades</span><span class="chip">Asset movement</span><span class="chip">Money movement</span><span class="chip">Reconciliation workbook</span>
           </div>
@@ -262,17 +272,23 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
       </article>
       <article class="step" data-step="1">
         <div class="copy">
-          <div class="num"><b>02</b> &nbsp;WHAT I DID</div>
-          <h2>I brought the business knowledge. AI helped me build it.</h2>
-          <p>I knew what the numbers had to mean, which accounts belonged to the same person and what the team needed to see. Working with Claude, I built a pipeline that takes each new report set, brings everything together in one place and checks PRISM's totals against the custodian's statements, so the dashboard matches the official records.</p>
-          <p>Building it meant learning the data inside out: how accounts connect, how corrections show up, and how to present it so anyone can read it.</p>
+          <div class="num"><b>02</b> &nbsp;WHAT I BUILT</div>
+          <h2>I owned it from idea to launch.</h2>
+          <p>Using Claude as my engineering partner, I led every part of PRISM myself:</p>
+          <ul class="feat">
+            <li><b>Data pipeline:</b> new reports load automatically, get checked for gaps and are combined into one clean dataset.</li>
+            <li><b>One view per client:</b> every account is linked to the right person, so each client's full picture is in one place.</li>
+            <li><b>Ten dashboards:</b> the firm, clients, deals, shareholders and leads, designed to be fast and easy to read.</li>
+            <li><b>Built to be trusted:</b> PRISM checks its totals against the custodian's statements, so it matches the official records.</li>
+            <li><b>Connected and secure:</b> linked to our CRM and live market prices, behind a secure login.</li>
+          </ul>
         </div>
       </article>
       <article class="step" data-step="2">
         <div class="copy">
           <div class="num"><b>03</b> &nbsp;ASK PRISM</div>
-          <h2>Just ask.</h2>
-          <p>Ask PRISM is the AI assistant inside the platform. Anyone on the team can type or speak a question in English or Spanish, attach a spreadsheet or a screenshot, and get an answer with a link to the page behind every figure.</p>
+          <h2>Then I gave it a voice.</h2>
+          <p>I added Ask PRISM, an AI assistant built on Claude. Anyone on the team can type or speak a question in English or Spanish, attach a spreadsheet or a screenshot, and get an answer in seconds, with a link to the page behind every figure.</p>
         </div>
       </article>
     </div>
@@ -325,7 +341,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
 
           <!-- 3: Ask PRISM (real screenshot, no client data) -->
           <div class="layer ask">
-            <div class="screen"><img src="ask-prism-v2.png" alt="" width="1365" height="624" loading="lazy"></div>
+            <div class="screen"><img src="ask-prism.png" alt="" width="1576" height="908" loading="lazy"></div>
           </div>
         </div>
         <div class="progress"><span class="on" data-p="0">8 reports</span><span data-p="1">1 dashboard</span><span data-p="2">Just ask</span></div>
@@ -337,11 +353,11 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
 
 <section class="band">
   <div class="wrap">
-    <div class="kicker rv">What changed</div>
+    <div class="kicker rv">The result</div>
     <h2 class="rv">Questions that took hours now take seconds.</h2>
     <div class="stats">
-      <div class="stat rv"><b><span>8 → </span><span class="count" data-from="8" data-to="1">1</span></b><span>report types combined into one dataset</span></div>
-      <div class="stat rv"><b class="count" data-from="0" data-to="10">10</b><span>views: firm, clients, deals, shareholders, leads and more</span></div>
+      <div class="stat rv"><b><span>8 → </span><span class="count" data-from="8" data-to="1">1</span></b><span>report types brought together in one place</span></div>
+      <div class="stat rv"><b class="count" data-from="0" data-to="10">10</b><span>dashboard views: firm, clients, deals, shareholders, leads and more</span></div>
       <div class="stat rv"><b class="count" data-from="0" data-to="2">2</b><span>languages, English and Spanish, typed or spoken</span></div>
       <div class="stat rv"><b><s class="was">Hours</s><span class="swap">Seconds</span></b><span>to answer what used to take hours</span></div>
     </div>
@@ -366,10 +382,25 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
 
 <section class="band">
   <div class="wrap">
+    <div class="kicker rv">What I bring</div>
+    <h2 class="rv">What building PRISM says about how I work.</h2>
+    <div class="skills">
+      <div class="skill rv"><h3>Business first</h3><p>I start from the questions people actually ask, then work back to the data and the tools.</p></div>
+      <div class="skill rv"><h3>Fluent with AI</h3><p>I use AI as a real engineering partner, and I build AI into tools people use every day.</p></div>
+      <div class="skill rv"><h3>Data skills</h3><p>Automated data pipelines, data-quality checks and matching records across systems.</p></div>
+      <div class="skill rv"><h3>Product and design</h3><p>Clean, fast interfaces people want to open, on a laptop or a phone.</p></div>
+      <div class="skill rv"><h3>End-to-end ownership</h3><p>From the first idea to a live, secure product, then improving it week after week.</p></div>
+      <div class="skill rv"><h3>Careful with data</h3><p>A compliance background means guardrails come first: secure login, read-only AI, no client data on public pages.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
     <div class="kicker rv">What's next</div>
     <div class="next rv">
       <h2>An in-house CRM</h2>
-      <p>I've already started the next project: our own CRM, built to work hand in hand with PRISM, so client relationships and client data finally live in the same place.</p>
+      <p>I've already started my next build: our own CRM, designed to work hand in hand with PRISM, so client relationships and client data live in the same place.</p>
     </div>
   </div>
 </section>
@@ -377,7 +408,7 @@ footer{padding:36px 0 48px;border-top:1px solid var(--line);text-align:center;co
 <footer>
   <div class="wrap">
     <p class="note">And yes, I had help from AI on this page too. After everything we've built together, it seemed only fair.</p>
-    <p><a href="https://www.linkedin.com/in/roberto-bermudez-6012aa218/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://mdbprism.com" target="_blank" rel="noopener">mdbprism.com</a> (login required)</p>
+    <p><a href="https://www.linkedin.com/in/roberto-bermudez-6012aa218/" target="_blank" rel="noopener">LinkedIn</a></p>
   </div>
 </footer>
 
